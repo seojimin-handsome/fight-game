@@ -1,0 +1,352 @@
+fileFormatVersion: 2
+guid: 89c7aa5e2bb88654e8aadd542a146bc4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6914574339478727039
+    second: sonic_wave_spritesheet_8x1_256_0
+  - first:
+      213: 1581872193395210608
+    second: sonic_wave_spritesheet_8x1_256_1
+  - first:
+      213: 7560086028688249976
+    second: sonic_wave_spritesheet_8x1_256_2
+  - first:
+      213: 488016532333352124
+    second: sonic_wave_spritesheet_8x1_256_3
+  - first:
+      213: -2810223955167972080
+    second: sonic_wave_spritesheet_8x1_256_4
+  - first:
+      213: -580922654944913971
+    second: sonic_wave_spritesheet_8x1_256_5
+  - first:
+      213: -5891029832013136815
+    second: sonic_wave_spritesheet_8x1_256_6
+  - first:
+      213: -9200876323886096168
+    second: sonic_wave_spritesheet_8x1_256_7
+  - first:
+      213: 3169966443540846526
+    second: sonic_wave_spritesheet_8x1_256_8
+  - first:
+      213: 1847187967932506259
+    second: sonic_wave_spritesheet_8x1_256_9
+  - first:
+      213: -2234722617289568150
+    second: sonic_wave_spritesheet_8x1_256_10
+  - first:
+      213: 1882916111998592403
+    second: sonic_wave_spritesheet_8x1_256_11
+  - first:
+      213: -7412644313582848164
+    second: sonic_wave_spritesheet_8x1_256_12
+  - first:
+      213: -411071304858260521
+    second: sonic_wave_spritesheet_8x1_256_13
+  - first:
+      213: -2495078388092151634
+    second: sonic_wave_spritesheet_8x1_256_14
+  - first:
+      213: 5355661516776043877
+    second: sonic_wave_spritesheet_8x1_256_15
+  - first:
+      213: -2510555288965176549
+    second: sonic_wave_spritesheet_8x1_256_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7929ad0ab085ff50800000000000000
+      internalID: 6914574339478727039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079b367f060f3f510800000000000000
+      internalID: 1581872193395210608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8745b532032dae860800000000000000
+      internalID: 7560086028688249976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb45f365378c5c600800000000000000
+      internalID: 488016532333352124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0157be4b3341009d0800000000000000
+      internalID: -2810223955167972080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc518065ce520f7f0800000000000000
+      internalID: -580922654944913971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cb0ad649bde3ea0800000000000000
+      internalID: -5891029832013136815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sonic_wave_spritesheet_8x1_256_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0a7745bbbef4080800000000000000
+      internalID: -9200876323886096168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5fb6522a8d7d5474d89d78a61010654f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sonic_wave_spritesheet_8x1_256_0: 6914574339478727039
+      sonic_wave_spritesheet_8x1_256_1: 1581872193395210608
+      sonic_wave_spritesheet_8x1_256_2: 7560086028688249976
+      sonic_wave_spritesheet_8x1_256_3: 488016532333352124
+      sonic_wave_spritesheet_8x1_256_4: -2810223955167972080
+      sonic_wave_spritesheet_8x1_256_5: -580922654944913971
+      sonic_wave_spritesheet_8x1_256_6: -5891029832013136815
+      sonic_wave_spritesheet_8x1_256_7: -9200876323886096168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
